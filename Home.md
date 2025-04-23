@@ -1,4 +1,4 @@
-# JS8-Undirected-NETs wiki
+# Intro to JS8-Undirected-NETs
 
 
 
